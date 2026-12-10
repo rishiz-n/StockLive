@@ -6,8 +6,12 @@ StockLive is a high-performance, real-time stock watchlist Android application b
 
 ## 📱 App Demo & Preview
 
-A full video recording demonstrating the real-time WebSocket price updates, flash indicators, and interactive UI components is available in the app assets:
-- **Location**: [`app/assets/stocklive.mp4`](file:///Users/rishiz/AndroidStudioProjects/StockLive/app/assets/stocklive.mp4)
+Watch the app in action demonstrating real-time WebSocket streaming, live price updates, and green/red flash indicators:
+
+<video controls width="100%">
+  <source src="app/assets/stocklive.mp4" type="video/mp4">
+  Your browser does not support the video tag. Download the video from <a href="app/assets/stocklive.mp4">app/assets/stocklive.mp4</a>.
+</video>
 
 ---
 
