@@ -6,7 +6,9 @@ StockLive is a high-performance, real-time stock watchlist Android application b
 
 ## 📱 App Demo & Preview
 
-![StockLive App Demo](app/assets/stocklive.gif)
+<p align="center">
+  <img src="app/assets/stocklive.gif" alt="StockLive App Demo" width="350" />
+</p>
 
 *(If the GIF doesn't load or for higher quality, you can also [watch or download the MP4 video recording](app/assets/stocklive.mp4).)*
 
